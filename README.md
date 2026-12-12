@@ -9,6 +9,8 @@ Package license: MIT
 
 Summary: A pure python-based utility to extract text and images from docx files.
 
+Development: https://github.com/ankushshah89/python-docx2txt
+
 A pure python-based utility to extract text and images from docx files.
 
 Current build status
