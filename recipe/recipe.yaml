@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.9"
+  version: "0.10"
 
 package:
   name: docx2txt
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/docx2txt/docx2txt-${{ version }}.tar.gz
-  sha256: 18013f6229b14909028b19aa7bf4f8f3d6e4632d7b089ab29f7f0a4d1f660e28
+  sha256: 410cc053bd8629a70c22e931ffda9dbada0c2fcfce4c58c394408a995eb3f60d
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
